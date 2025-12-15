@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Square Finder by Kamal Classes</title>
+    <link rel="stylesheet" href="css/mystyle.css">
+</head>
+
+<body>
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">AboutUs</a>
+    </div>
+
+    <br>
+
+    <h1>Result Page</h1>
+
+    <h3 id="msg"></h3>
+
+    <script>
+        let msg = document.getElementById("msg");
+        let res = localStorage.getItem("res");
+
+        if (res === null) {
+            alert("go to home page");
+            window.location.href = "index.html";
+        } else {
+            msg.innerHTML = res;
+        }
+    </script>
+
+</body>
+</html>
